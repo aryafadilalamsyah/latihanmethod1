@@ -1,32 +1,32 @@
 ﻿// See https://aka.ms/new-console-template for more information
-int a = 10, b = 2, c = 0;
+ c = 0;
 
-void tambah ()
+void tambah (int a, int b)
 {
     c = a + b;
     Console.WriteLine($"{a} + {b} = {c}")
 }
 
-void kurang ()
+void kurang (int a, int b)
 {
     c = a - b;
     Console.WriteLine($"{a} - {b} = {c}")
 }
 
-void kali ()
+void kali (int a, int b)
 {
     c = a * b;
     Console.WriteLine($"{a} * {b} = {c}")
 }
 
-void bagib ()
+void bagib (int a, int b)
 {
     c = a / b;
     Console.WriteLine($"{a} / {b} = {c}")
 }
 
-tambah();
-kurang();
-kali();
-tambah();
-bagi();
+tambah(8, 2);
+kurang(5, 2);
+kali(3, 10);
+tambah(9, 6);
+bagi(8, 4);
